@@ -8,7 +8,7 @@ tags:
 
 Before 1800, famine was a persistent threat to people worldwide. Despite significant increases in food production throughout history, humanity remained trapped in cycles of starvation. This occurred because any surplus food would lead to higher birth rates, eventually pushing the population back to the brink of hunger.
 
-For example, high-yield crops from the Americas, such as maize and sweet potatoes, were introduced to China around 1600. While these crops helped sustain a larger population, they did not eliminate famine. Instead, China's population tripled within a century, once again straining resources.
+For example, high-yield crops from the Americas, such as maize and sweet potatoes, were introduced to China around 1600. While these crops helped sustain a larger population, they did not eliminate famine. Instead, China's population roughly doubled over the following two centuries (from about 150 million around 1600 to about 300 million by 1800), once again straining resources.
 
 The situation began to change after 1800, as many countries broke free from the Malthusian Trap. Two key factors contributed to this transformation:
 
