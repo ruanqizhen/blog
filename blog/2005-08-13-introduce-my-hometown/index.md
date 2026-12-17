@@ -5,7 +5,7 @@ tags:
   - "英语学习"
 ---
 
-I lived in a small town in the northeast of Inner Mongolia province, called Jagedaqi (加格达奇), before I started elementary school. It is located at the foot of the Xing’an Mountains. Although I spent many years there, I was too young to explore much of the town. I could barely remember what it looked like until one summer a few years ago when I had the chance to visit again.
+I lived in a small town called Jagedaqi (加格达奇) before I started elementary school. It is in the Greater Khingan Mountains of Heilongjiang Province, near Inner Mongolia. Although I spent many years there, I was too young to explore much of the town. I could barely remember what it looked like until one summer a few years ago when I had the chance to visit again.
 
 On the train ride to Jagedaqi, the view from the window was filled with endless meadows. Occasionally, I saw boys riding horses. Just a few hundred meters away, they were galloping, shouting, and chasing one another for fun. I thought to myself, "This must be every boy’s dream." Riding a horse must feel like flying—on the boundless meadow, nothing holds them back. They can embrace the speed and freedom of horseback riding. City boys, by contrast, often seek thrills by speeding in cars—a dangerous alternative.
 
@@ -18,7 +18,7 @@ For about seven months of the year, snow blankets the Xing’an Mountains. I ado
 As beautiful as snow is, winters here are tough.
 First, food was a constant worry. Winter offered few choices. We Chinese distinguish between staple foods, vegetables, meats, and fish. Before I became a teenager, corn was our main staple. Later, rice and wheat replaced corn, but there was a time when all we had was corn. I reached my limit during that period and swore I’d never eat corn again once I left. My cousins in Wuxi love corn, and despite my explanations, they couldn’t understand why I hated such a "delicious" food.
 
-Vegetables were stored in the fall. Only Chinese cabbage, potatoes, and radishes could last through the winter. Every autumn, my family bought 300 to 500 pounds of cabbage and a few pounds of potatoes and radishes to store in our cellar. Like humans, animals such as squirrels, ants, and bees also stockpiled food to survive the freezing days. Thankfully, things are much better now. Thanks to the market economy and modern transportation, agricultural products from the south reach the north even in winter, providing us with more choices.
+Vegetables were stored in the fall. Only Chinese cabbage, potatoes, and radishes could last through the winter. Every autumn, my family bought 300 to 500 pounds of cabbage and a few hundred pounds of potatoes and radishes to store in our cellar. Like humans, animals such as squirrels, ants, and bees also stockpiled food to survive the freezing days. Thankfully, things are much better now. Thanks to the market economy and modern transportation, agricultural products from the south reach the north even in winter, providing us with more choices.
 
 Winter also posed challenges for transportation. Snow-covered roads became dangerously slippery, forcing bus services to shut down. When the wind was too strong to ride bicycles, we had to walk to school or work.
 

@@ -23,12 +23,12 @@ You may be curious why there are so many kinds of insects. I know some of the re
 
 1. For hundreds of millions of years, insects were the only creatures on Earth that could fly until birds emerged. They could easily migrate to other habitats or escape their enemies with the help of their wings. Insects exploit every possible niche once they arrive on Earth.
 
-2. The size of an insect is usually tiny. The largest insect is about the size of an egg. For the smallest ones, 10 million of them together weigh about as much as one egg. This means an insect requires only a minimal amount of food to survive. For example, a cockroach can live for two months without eating anything. Additionally, they can hide almost anywhere.
+2. The size of an insect is usually tiny. The largest insects, such as some stick insects and giant katydids, can be far longer than an egg. For the smallest ones, 10 million of them together weigh about as much as one egg. This means an insect requires only a minimal amount of food to survive. For example, a cockroach can live for two months without eating anything. Additionally, they can hide almost anywhere.
 
 3. Almost anything can be food for insects. A cockroach can live its entire life inside a television set by eating the wax on the circuit board.
 
 4. Insects have an incredible reproductive capability. On average, an insect can lay hundreds of eggs at a time, and some can lay millions of eggs.
 
-5. The first insects appeared 350 million years ago. Over this vast period, insects have adapted perfectly to the world. They have evolved various capabilities to protect themselves, some of which are hard to imagine. For example, some insects can live in deserts where temperatures exceed 50°C (122°F), while others can survive in environments as cold as -50°C (-58°F). Some flies can live in pure salt, pure oil, or even pure carbon dioxide. 
+5. The first insects appeared roughly 480 million years ago. Over this vast period, insects have adapted perfectly to the world. They have evolved various capabilities to protect themselves, some of which are hard to imagine. For example, some insects can live in deserts where temperatures exceed 50°C (122°F), while others can survive in environments as cold as -50°C (-58°F). Some insects can survive in remarkably harsh conditions, such as salt lakes or oil seeps. 
 
 Insects are truly remarkable creatures. Their diversity, adaptability, and resilience have allowed them to thrive for millions of years. Whether you’re fascinated by their biology, their role in ecosystems, or simply their beauty, there’s no denying that insects are an essential part of our world. Next time you see a butterfly, a beetle, or even a humble ant, take a moment to appreciate the incredible complexity of these tiny wonders.

@@ -11,7 +11,7 @@ The most striking geographic feature in Europe is the Alps, a majestic mountain 
 
 If you visit the Alps between June and September, during its brief spring-through-fall season, you’ll find the hills covered with a tapestry of tiny, multicolored blossoms. With some luck, you might even spot the rare and treasured edelweiss growing on the mountain slopes.
 
-The name "edelweiss" comes from two German words: Edel, meaning noble or elegant, and Weiss, meaning white. Edelweiss is a perennial herb with sage-green leaves. Its flowers, which bloom from July to August, feature a yellow center surrounded by five white, star-shaped petals. It has become a symbol of the Alps and serves as the national flower of both Austria and Switzerland.
+The name "edelweiss" comes from two German words: Edel, meaning noble or elegant, and Weiss, meaning white. Edelweiss is a perennial herb with sage-green leaves. Its flowers, which bloom from July to August, feature tiny yellow flowers surrounded by white, star-shaped bracts (the showy white parts are bracts, not petals, and their number is not fixed). It has become a symbol of the Alps and serves as the national flower of both Austria and Switzerland.
 
 Locals in the Alps often refer to the edelweiss as "Cloud Flowers", "Blossoms of Snow", or the "Queen of Mountain Flowers". According to Alpine tradition, the flower represents purity and bravery. It was once customary for young men to climb steep cliffs to pick edelweiss as a token of love for their sweethearts. This act of courage was seen as proof of their strength and devotion. Sadly, many lost their lives attempting this daring feat.
 

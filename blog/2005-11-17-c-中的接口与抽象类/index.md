@@ -76,7 +76,7 @@ public interface IBroker // 定义股票经纪人接口
   ```
 - **显式实现**：当类实现多个接口，且接口成员名称冲突时，使用显式实现。显式实现需通过接口的完全限定名。例如：
   ```csharp
-  public decimal IBroker.PricePerTrade
+  decimal IBroker.PricePerTrade
   {
       get { return pricePerTrade; }
       set { pricePerTrade = value; }
