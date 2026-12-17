@@ -36,7 +36,7 @@ tags:
 
    - **System.Collections.Generic**（C# 2.0 引入）  
      C# 2.0 引入泛型编程后，该命名空间新增了泛型集合类，极大地提升了代码的类型安全性和性能。主要容器包括：  
-     - `Dictionary`：键值对集合，类似于 STL 中的 `map` 和 `multimap`。  
+     - `Dictionary`：键值对集合，类似于 STL 中的 `map`（键不允许重复，因此不对应 `multimap`）。  
      - `LinkedList`：双向链表实现，用于插入和删除频繁的场景。  
      - `List`：类似于 STL 中的 `vector`，是一个动态数组。  
      - `Queue`：先进先出（FIFO）集合，与 STL 中的 `queue` 功能类似。  
@@ -52,8 +52,10 @@ C# 和 C++ STL 提供的容器种类有一定相似性，但也存在一些显�
 | **C# 容器**                   | **STL 容器**              | **功能描述**                       |
 |-------------------------------|--------------------------|-----------------------------------|
 | `Array`                       | `vector`                | 动态数组，支持随机访问。           |
-| `Dictionary`                  | `map`/`multimap`        | 键值对集合，支持快速查找。         |
-| `List` / `SortedList`         | `list`                  | 单链表/有序列表。                 |
+| `Dictionary`                  | `map`                   | 键值对集合，支持快速查找。         |
+| `List`                        | `vector`                | 动态数组。                         |
+| `LinkedList`                  | `list`                  | 双向链表。                         |
+| `SortedList`                  | —                       | 按键排序的键值对列表。             |
 | `Queue`                       | `queue`                 | 先进先出的队列结构。               |
 | `Stack`                       | `stack`                 | 后进先出的栈结构。                 |
 | `BitArray`                    | `bitset`                | 位操作集合。                      |

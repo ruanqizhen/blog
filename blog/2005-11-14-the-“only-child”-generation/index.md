@@ -5,7 +5,7 @@ tags:
   - "英语学习"
 ---
 
-The majority of Chinese families now have only one child, thanks to the one-child policy that has been in place for nearly 20 years. By 2001, there were already 240 million “only children” in China—a population roughly equivalent to that of the United States. In the coming decades, this generation of “only children” will rise to become the elite of society, and their influence on the world remains to be seen.
+The majority of Chinese families now have only one child, thanks to the one-child policy that has been in place for about 25 years. By 2001, there were already well over 100 million “only children” in China (some popular estimates put the number far higher, though such figures are hard to verify). In the coming decades, this generation of “only children” will rise to become the elite of society, and their influence on the world remains to be seen.
 
 As the sole child in their families, these children often receive more focused attention, and in some cases, indulgence. Parents strive to meet their every demand, sometimes at the risk of spoiling them. These children, often referred to as “little emperors”, face the danger of becoming over-pampered, self-centered, and unaccustomed to adversity.
 

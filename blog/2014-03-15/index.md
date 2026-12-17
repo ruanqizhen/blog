@@ -10,4 +10,4 @@ China and the US are roughly the same size geographically. However, while China 
 
 When considering population, at least 100 Chinese cities have populations exceeding one million. Meanwhile, in the US, only about 10 cities surpass the one-million-resident mark.
 
-Because cities in the US are often much smaller and more numerous, people may not be familiar with all of their names or locations. In many cases, metropolitan area names are used informally instead of the actual city name. For example, if someone asks where I live, I’ll say “Boston” instead of “Brookline,” my actual hometown, since many people might not know where Brookline is.
+Because cities in the US are often much smaller and more numerous, people may not be familiar with all of their names or locations. In many cases, metropolitan area names are used informally instead of the actual city name. For example, if someone asks where I live, I’ll say “Boston” instead of “Brookline,” the town where I actually live, since many people might not know where Brookline is.
