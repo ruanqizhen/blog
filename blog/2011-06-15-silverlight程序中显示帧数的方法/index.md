@@ -24,4 +24,4 @@ tags:
 *   使用 `CompositionTarget.Rendering` 计算帧数时，需要注意性能问题。频繁的事件处理可能会对程序性能产生一定的影响。因此，通常需要使用一个定时器来周期性地计算和更新帧数，而不是在每次事件触发时都进行计算。
 *   除了 `EnableFrameRateCounter` 和 `CompositionTarget.Rendering`，还可以使用一些性能分析工具来更全面地了解 Silverlight 应用程序的性能，例如 Visual Studio 的性能分析器。
 
-总而言之，`EnableFrameRateCounter` 提供了一个方便的快速查看帧数的方法，而 `CompositionTarget.Rendering` 则提供了一种在程序中计算帧数的途径。但需要理解它们之间的差异，并根据实际需求选择合适的方法。
+简单说，想瞄一眼帧数用 `EnableFrameRateCounter`，想在代码里拿到数值就用 `CompositionTarget.Rendering` 自己数。这两个数不是一回事，用之前得搞清楚自己要的是哪个。
